@@ -1,0 +1,101 @@
+# ============================================
+# ОБЩИЙ .gitignore для всех проектов
+# ============================================
+
+# ----------------------------
+# Node.js зависимости (все проекты)
+# ----------------------------
+**/node_modules/
+/.pnp
+.pnp.js
+
+# ----------------------------
+# Сборки и компиляция (frontend-angular)
+# ----------------------------
+**/dist/
+**/tmp/
+**/out-tsc/
+**/bazel-out/
+
+# ----------------------------
+# Сборки и компиляция (admin-react)
+# ----------------------------
+**/build/
+
+# ----------------------------
+# Логи (все проекты)
+# ----------------------------
+**/npm-debug.log
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+
+# ----------------------------
+# Покрытие тестами (все проекты)
+# ----------------------------
+**/coverage/
+
+# ----------------------------
+# Файлы окружения (все проекты)
+# ----------------------------
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+
+# ----------------------------
+# IDE и редакторы кода
+# ----------------------------
+# WebStorm / IntelliJ IDEA
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Sublime Text
+*.sublime-workspace
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# C9
+.c9/
+
+# ----------------------------
+# Временные файлы и кэш
+# ----------------------------
+.history/
+.sass-cache/
+/connect.lock
+/libpeerconnection.log
+testem.log
+/typings
+/.angular/cache/
+
+# ----------------------------
+# Системные файлы (Windows, macOS, Linux)
+# ----------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ----------------------------
+# Другое
+# ----------------------------
+*.launch
